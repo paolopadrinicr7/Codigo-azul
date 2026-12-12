@@ -1,263 +1,263 @@
-// CÓDIGO AZUL V6: 20 preguntas revisadas. Últimas 3 son finales ×3.
+// Caso de Sofía: 20 preguntas en el orden proporcionado.
 export const questions = [
   {
     "difficulty": "Fácil",
-    "level": "Inicio de consulta",
-    "title": "Un paciente llega por primera vez a consulta. ¿Cuál apertura facilita una relación de confianza?",
+    "level": "Nivel 1 · Identificación del problema",
+    "title": "¿Qué enfermedad presenta Sofía según su biometría hemática simulada?",
     "options": [
-      "Revisar el expediente y empezar con los antecedentes",
-      "Solicitar los síntomas y explicar el plan al terminar",
-      "Presentarse, confirmar su nombre y explicar el encuentro",
-      "Pedir los estudios y dejar las preguntas para después"
-    ],
-    "correct": 2,
-    "explanation": "Presentarse, identificar al paciente y explicar el propósito de la consulta establece el encuadre y favorece la confianza."
-  },
-  {
-    "difficulty": "Media",
-    "level": "Escucha activa",
-    "title": "La paciente dice: «Me preocupa que el tratamiento afecte mi trabajo». ¿Qué respuesta permite comprender mejor su preocupación?",
-    "options": [
-      "«¿Qué parte de su trabajo le preocupa que cambie?»",
-      "«El tratamiento es seguro y podrá seguir trabajando»",
-      "«Primero revisemos sus síntomas y luego hablamos de eso»",
-      "«Es normal preocuparse; muchas personas sienten lo mismo»"
-    ],
-    "correct": 0,
-    "explanation": "La pregunta abierta y específica explora qué significa el trabajo para la paciente sin anticipar su respuesta ni minimizarla."
-  },
-  {
-    "difficulty": "Media",
-    "level": "Verificación de comprensión",
-    "title": "Después de explicar un medicamento, el paciente asegura haber entendido. ¿Qué intervención comprueba mejor la claridad de la explicación?",
-    "options": [
-      "«¿Le quedó claro todo lo que acabo de explicar?»",
-      "«¿Puede repetir exactamente las indicaciones que di?»",
-      "«¿Promete que seguirá el tratamiento como indiqué?»",
-      "«Para ver si fui claro, ¿cómo lo tomará en casa?»"
-    ],
-    "correct": 3,
-    "explanation": "Teach-back pide explicar con palabras propias cómo aplicará las indicaciones. Evalúa la claridad de la comunicación, no la obediencia."
-  },
-  {
-    "difficulty": "Difícil",
-    "level": "Confidencialidad",
-    "title": "Un adulto con capacidad para decidir prohíbe informar a su hija del diagnóstico. Ella insiste porque paga el tratamiento. ¿Qué procede?",
-    "options": [
-      "Informar solo del diagnóstico, pues financia la atención",
-      "Respetar su decisión y explorar cómo desea involucrarla",
-      "Pedir a la hija que confirme si él comprendió los riesgos",
-      "Compartir el pronóstico, pero reservar el diagnóstico"
+      "Anemia hemolítica",
+      "Anemia ferropénica leve",
+      "Anemia megaloblástica",
+      "Anemia aplásica"
     ],
     "correct": 1,
-    "explanation": "El pago no concede acceso a información confidencial. Si el paciente conserva capacidad, se respeta su decisión y se puede explorar si desea involucrar a su hija."
-  },
-  {
-    "difficulty": "Media",
-    "level": "Empatía",
-    "title": "Una persona comienza a llorar cuando se le indica realizar otro estudio. ¿Cuál respuesta combina validación y exploración?",
-    "options": [
-      "«No se preocupe; todavía no tenemos un diagnóstico»",
-      "«Podemos hablar cuando se sienta menos alterada»",
-      "«Le explicaré la prueba para que deje de preocuparse»",
-      "«Veo que esto le afecta; ¿qué le preocupa más?»"
-    ],
-    "correct": 3,
-    "explanation": "Nombrar con prudencia la emoción y preguntar por su origen permite comprender la preocupación sin minimizarla ni imponer explicaciones."
+    "explanation": "En la biometría hemática simulada del caso, la enfermedad indicada es anemia ferropénica leve."
   },
   {
     "difficulty": "Fácil",
-    "level": "Lenguaje claro",
-    "title": "¿Cómo explicarías un resultado negativo sin recurrir a tecnicismos ni prometer certeza absoluta?",
+    "level": "Nivel 1 · Identificación del problema",
+    "title": "¿Qué deficiencia nutricional caracteriza la enfermedad de Sofía?",
     "options": [
-      "«El resultado descarta cualquier problema relacionado»",
-      "«La hipótesis clínica inicial no tuvo confirmación»",
-      "«La prueba no encontró lo que estábamos buscando»",
-      "«Su estudio es negativo, así que puede estar tranquilo»"
-    ],
-    "correct": 2,
-    "explanation": "La formulación sencilla describe lo que encontró la prueba, sin afirmar que descarta todas las enfermedades."
-  },
-  {
-    "difficulty": "Media",
-    "level": "Comunicación no verbal",
-    "title": "Un paciente evita mirar a los ojos, pero responde con claridad. ¿Qué interpretación es la más prudente?",
-    "options": [
-      "El gesto aislado no permite concluir cómo se siente",
-      "Probablemente oculta datos relevantes de la consulta",
-      "Su lenguaje corporal confirma una actitud defensiva",
-      "Conviene pedirle que mantenga contacto visual continuo"
-    ],
-    "correct": 0,
-    "explanation": "El contacto visual varía con el contexto, la cultura y las características personales. No permite inferir por sí solo desconfianza o engaño."
-  },
-  {
-    "difficulty": "Media",
-    "level": "Estructura de entrevista",
-    "title": "El paciente lleva varios minutos narrando detalles y necesitas precisar cuándo comenzó el dolor. ¿Cómo intervenir?",
-    "options": [
-      "Interrumpir con una pregunta cerrada para ahorrar tiempo",
-      "Pedir permiso para precisar el inicio y luego continuar",
-      "Esperar sin intervenir, aunque se pierda la cronología",
-      "Pedirle que omita detalles para centrarse en el dolor"
-    ],
-    "correct": 1,
-    "explanation": "Una interrupción señalizada con permiso permite orientar la entrevista y conservar la alianza terapéutica."
-  },
-  {
-    "difficulty": "Difícil",
-    "level": "Comunicación de incertidumbre",
-    "title": "Un estudio inicial no explica los síntomas. El paciente pregunta: «¿Entonces no tengo nada?». ¿Qué respuesta es más adecuada?",
-    "options": [
-      "«Si salió normal, lo más probable es que no sea grave»",
-      "«Este estudio no explica los síntomas; revisemos qué sigue»",
-      "«Necesitamos más pruebas antes de hablar de resultados»",
-      "«Puede ser estrés; observemos si los síntomas desaparecen»"
-    ],
-    "correct": 1,
-    "explanation": "Se debe explicar el alcance limitado del estudio, reconocer la incertidumbre y acordar los siguientes pasos sin invalidar los síntomas."
-  },
-  {
-    "difficulty": "Media",
-    "level": "Decisión compartida",
-    "title": "Dos tratamientos son razonables, pero difieren en efectos secundarios y frecuencia de visitas. ¿Qué facilita decidir?",
-    "options": [
-      "Elegir el más eficaz y comunicar sus inconvenientes",
-      "Enumerar los riesgos y pedir que el paciente decida solo",
-      "Sugerir el más cómodo para reducir dudas y ansiedad",
-      "Comparar las opciones y explorar prioridades personales"
+      "Vitamina B12",
+      "Ácido fólico",
+      "Calcio",
+      "Hierro"
     ],
     "correct": 3,
-    "explanation": "La decisión compartida combina información clínica sobre las alternativas con preferencias, circunstancias y valores del paciente."
-  },
-  {
-    "difficulty": "Media",
-    "level": "Barreras de idioma",
-    "title": "Una persona con dominio limitado del español debe consentir un procedimiento. ¿Qué estrategia favorece una decisión informada?",
-    "options": [
-      "Pedir a su acompañante que traduzca el formulario",
-      "Explicar más despacio y repetir las frases difíciles",
-      "Usar intérprete capacitado y dirigirse al paciente",
-      "Entregar el consentimiento y solicitar su firma luego"
-    ],
-    "correct": 2,
-    "explanation": "Un intérprete capacitado favorece precisión, privacidad y participación directa; hablar más despacio no resuelve la barrera idiomática."
+    "explanation": "La anemia ferropénica se caracteriza por una deficiencia de hierro."
   },
   {
     "difficulty": "Fácil",
-    "level": "Pregunta abierta",
-    "title": "¿Cuál pregunta invita al paciente a contar su problema con sus propias palabras?",
+    "level": "Nivel 1 · Identificación del problema",
+    "title": "¿Cuántas horas duerme Sofía aproximadamente cada noche?",
     "options": [
-      "«¿Qué ha notado desde que empezó a sentirse mal?»",
-      "«¿El dolor comenzó después de comer?»",
-      "«¿Le duele más al respirar o al moverse?»",
-      "«¿Tiene náuseas además de la molestia?»"
+      "4 horas",
+      "6 horas",
+      "8 horas",
+      "10 horas"
     ],
     "correct": 0,
-    "explanation": "La pregunta abierta permite una narración inicial sin limitar de entrada la respuesta a categorías sugeridas por el entrevistador."
+    "explanation": "Según el caso, Sofía duerme aproximadamente cuatro horas por noche."
   },
   {
-    "difficulty": "Media",
-    "level": "Participación del paciente",
-    "title": "La pareja responde constantemente por el paciente, quien intenta hablar. ¿Cuál es la mejor intervención inicial?",
+    "difficulty": "Fácil",
+    "level": "Nivel 1 · Identificación del problema",
+    "title": "¿Qué motivó a Sofía a descuidar sus hábitos saludables?",
     "options": [
-      "Pedir a la pareja que espere fuera sin consultarlo antes",
-      "Dejar que la pareja termine para evitar un conflicto",
-      "Preguntar al paciente cómo desea que participe su pareja",
-      "Dirigir todas las preguntas a la pareja por eficiencia"
+      "La falta de interés académico",
+      "El exceso de actividad física",
+      "La sobrecarga académica",
+      "Una enfermedad respiratoria"
     ],
     "correct": 2,
-    "explanation": "La preferencia del paciente guía la participación del acompañante. Se protege su voz sin asumir que desea excluir a su pareja."
+    "explanation": "La sobrecarga académica motivó a Sofía a descuidar sus hábitos saludables."
   },
   {
-    "difficulty": "Difícil",
-    "level": "Malas noticias",
-    "title": "Antes de revelar un hallazgo preocupante, el paciente pregunta: «¿Es grave?». No sabes cuánto detalle quiere. ¿Cómo responder?",
+    "difficulty": "Fácil",
+    "level": "Nivel 1 · Identificación del problema",
+    "title": "¿Qué conjunto de síntomas presenta Sofía?",
     "options": [
-      "«Primero escucharé qué le dijeron sobre el estudio»",
-      "«Hay un hallazgo importante; ¿qué desea saber ahora?»",
-      "«Es mejor explicárselo todo de una vez para ser claros»",
-      "«Podemos llamar a su familia antes de darle detalles»"
+      "Fiebre, tos y congestión",
+      "Fatiga, palidez y mareos",
+      "Náuseas, vómitos y diarrea",
+      "Cefalea, fiebre y escalofríos"
     ],
     "correct": 1,
-    "explanation": "La respuesta reconoce honestamente la importancia del hallazgo y explora cuánto desea saber el paciente, sin ocultarlo ni imponer información."
+    "explanation": "Los síntomas descritos en el caso son fatiga, palidez y mareos."
   },
   {
     "difficulty": "Media",
-    "level": "Reparación de confianza",
-    "title": "El paciente comenta: «Sentí que no me escuchó porque miraba la pantalla». ¿Qué respuesta ayuda más a reparar la relación?",
+    "level": "Nivel 2 · Anemia y alteraciones fisiológicas",
+    "title": "¿Cuál es la principal función de la hemoglobina?",
     "options": [
-      "«Lamento que se sintiera así; ¿qué no pude escuchar?»",
-      "«Revisaba datos para atenderlo con mayor seguridad»",
-      "«La computadora es obligatoria durante la consulta»",
-      "«La próxima vez tomaré notas cuando usted se vaya»"
-    ],
-    "correct": 0,
-    "explanation": "Reconocer el impacto y ofrecer espacio para recuperar lo que faltó es más reparador que justificarse o prometer algo poco realista."
-  },
-  {
-    "difficulty": "Media",
-    "level": "Barreras económicas",
-    "title": "Un paciente dice que no puede pagar el medicamento recomendado. ¿Qué respuesta inicial favorece un plan viable?",
-    "options": [
-      "«Es importante que haga el esfuerzo por conseguirlo»",
-      "«Pregunte si su familia puede ayudarle con el costo»",
-      "«Por ahora deje el tratamiento hasta tener dinero»",
-      "«Revisemos qué costo le dificulta y otras opciones»"
-    ],
-    "correct": 3,
-    "explanation": "Explorar la barrera económica sin juzgar permite buscar alternativas seguras y factibles con el paciente."
-  },
-  {
-    "difficulty": "Media",
-    "level": "Consentimiento informado",
-    "title": "Una paciente firmó el consentimiento, pero pregunta qué pasaría si no se opera. ¿Qué debe hacer el médico?",
-    "options": [
-      "Recordar que la firma indica aceptación del procedimiento",
-      "Explicar la alternativa de no operarse y revisar su decisión",
-      "Detallar de nuevo la técnica sin discutir otras opciones",
-      "Pedir a su familiar que confirme que está de acuerdo"
-    ],
-    "correct": 1,
-    "explanation": "La firma no sustituye la comprensión. Deben explicarse las alternativas, incluida la no intervención, antes de confirmar una decisión informada."
-  },
-  {
-    "difficulty": "Difícil",
-    "level": "FINAL · Capacidad de decisión",
-    "title": "Un adulto ansioso rechaza un procedimiento urgente. Su motivo parece contradictorio, pero conversa con claridad. ¿Qué paso es prioritario?",
-    "options": [
-      "Evaluar si comprende, aprecia y razona sobre la decisión",
-      "Solicitar que su familiar autorice por el nivel de ansiedad",
-      "Asumir que su rechazo demuestra falta de capacidad",
-      "Aceptar el rechazo sin aclarar los riesgos inmediatos"
-    ],
-    "correct": 0,
-    "explanation": "La ansiedad o el desacuerdo no eliminan automáticamente la capacidad. Debe evaluarse para esa decisión, considerando comprensión, apreciación, razonamiento, expresión de elección y urgencia."
-  },
-  {
-    "difficulty": "Difícil",
-    "level": "FINAL · Privacidad",
-    "title": "Un paciente pidió no informar a su pareja. Luego pierde temporalmente la capacidad para decidir. ¿Cómo manejar la información?",
-    "options": [
-      "Compartir todo con la pareja al no poder decidir él",
-      "Mantener secreto absoluto incluso ante una urgencia",
-      "Pedir a la pareja autorización para revisar su expediente",
-      "Limitar la información a lo necesario y a quien corresponda"
-    ],
-    "correct": 3,
-    "explanation": "La incapacidad no elimina automáticamente la confidencialidad ni convierte a la pareja en representante. Se comparte solo lo necesario conforme a representación y normativa aplicable."
-  },
-  {
-    "difficulty": "Difícil",
-    "level": "FINAL · Transparencia",
-    "title": "Se informó como definitivo un resultado que era preliminar. Todavía no se conocen las consecuencias. ¿Cómo comunicarlo?",
-    "options": [
-      "Esperar hasta conocer todas las consecuencias del error",
-      "Corregir el dato sin mencionar la comunicación anterior",
-      "Reconocer el error, aclarar la incertidumbre y dar un plan",
-      "Atribuir el problema al laboratorio y pedir paciencia"
+      "Regular la temperatura corporal",
+      "Combatir microorganismos",
+      "Transportar oxígeno",
+      "Favorecer la coagulación"
     ],
     "correct": 2,
-    "explanation": "La transparencia exige corregir el error, distinguir lo conocido de lo incierto y explicar los próximos pasos sin culpar ni especular."
+    "explanation": "La función principal de la hemoglobina es transportar oxígeno."
+  },
+  {
+    "difficulty": "Media",
+    "level": "Nivel 2 · Anemia y alteraciones fisiológicas",
+    "title": "¿Por qué la anemia puede provocar cansancio en Sofía?",
+    "options": [
+      "Disminuye la capacidad de transportar oxígeno",
+      "Aumenta la producción de glucosa",
+      "Incrementa la absorción de hierro",
+      "Disminuye la actividad pulmonar"
+    ],
+    "correct": 0,
+    "explanation": "La anemia disminuye la capacidad de transportar oxígeno, lo que puede contribuir al cansancio."
+  },
+  {
+    "difficulty": "Media",
+    "level": "Nivel 2 · Anemia y alteraciones fisiológicas",
+    "title": "¿Qué valor de hemoglobina presentó Sofía?",
+    "options": [
+      "14.5 g/dL",
+      "9.1 g/dL",
+      "16.2 g/dL",
+      "11.2 g/dL"
+    ],
+    "correct": 3,
+    "explanation": "La hemoglobina reportada en el caso simulado es de 11.2 g/dL."
+  },
+  {
+    "difficulty": "Media",
+    "level": "Nivel 2 · Anemia y alteraciones fisiológicas",
+    "title": "¿Qué significa que los eritrocitos de Sofía sean microcíticos?",
+    "options": [
+      "Contienen demasiado hierro",
+      "Son más pequeños de lo normal",
+      "Son más grandes de lo normal",
+      "Presentan mayor cantidad de hemoglobina"
+    ],
+    "correct": 1,
+    "explanation": "La microcitosis significa que los eritrocitos son más pequeños de lo normal."
+  },
+  {
+    "difficulty": "Media",
+    "level": "Nivel 2 · Anemia y alteraciones fisiológicas",
+    "title": "¿Qué significa que sus eritrocitos sean hipocrómicos?",
+    "options": [
+      "Presentan un núcleo más grande",
+      "Transportan más nutrientes",
+      "Tienen menor coloración por falta de hemoglobina",
+      "Contienen mayor cantidad de oxígeno"
+    ],
+    "correct": 2,
+    "explanation": "La hipocromía describe una menor coloración de los eritrocitos por su menor contenido de hemoglobina."
+  },
+  {
+    "difficulty": "Media",
+    "level": "Nivel 2 · Anemia y alteraciones fisiológicas",
+    "title": "¿Qué estudio ayudaría a evaluar las reservas de hierro de Sofía?",
+    "options": [
+      "Ferritina sérica",
+      "Glucosa sérica",
+      "Creatinina sérica",
+      "Perfil lipídico"
+    ],
+    "correct": 0,
+    "explanation": "La ferritina sérica ayuda a evaluar las reservas de hierro."
+  },
+  {
+    "difficulty": "Media",
+    "level": "Nivel 2 · Anemia y alteraciones fisiológicas",
+    "title": "¿Qué hábito alimenticio pudo contribuir a su deficiencia de hierro?",
+    "options": [
+      "Consumir alimentos con vitamina C",
+      "Mantener horarios regulares",
+      "Consumir suficientes leguminosas",
+      "Omitir comidas y mantener una dieta poco variada"
+    ],
+    "correct": 3,
+    "explanation": "Omitir comidas y mantener una dieta poco variada pudo contribuir a una ingesta insuficiente de hierro. También pueden intervenir pérdidas sanguíneas o problemas de absorción. La causa exacta requiere valoración médica."
+  },
+  {
+    "difficulty": "Media",
+    "level": "Nivel 3 · Insomnio, cafeína y descanso",
+    "title": "¿Cómo consigue la cafeína mantener despierta temporalmente a Sofía?",
+    "options": [
+      "Aumentando la producción de melatonina",
+      "Bloqueando los receptores de adenosina",
+      "Disminuyendo la actividad cerebral",
+      "Estimulando la producción de hierro"
+    ],
+    "correct": 1,
+    "explanation": "La cafeína bloquea los receptores de adenosina, lo que contribuye a mantener temporalmente el estado de alerta."
+  },
+  {
+    "difficulty": "Media",
+    "level": "Nivel 3 · Insomnio, cafeína y descanso",
+    "title": "¿Qué problema puede generar consumir café durante la noche?",
+    "options": [
+      "Dificultad para conciliar el sueño",
+      "Mayor consolidación de recuerdos",
+      "Aumento del sueño profundo",
+      "Disminución del estado de alerta"
+    ],
+    "correct": 0,
+    "explanation": "Consumir cafeína por la noche puede dificultar conciliar el sueño."
+  },
+  {
+    "difficulty": "Media",
+    "level": "Nivel 3 · Insomnio, cafeína y descanso",
+    "title": "¿Qué ciclo perjudicial puede estar desarrollando Sofía?",
+    "options": [
+      "Estrés → descanso → recuperación",
+      "Café → sueño profundo → energía",
+      "Cansancio → café → insomnio → cansancio",
+      "Insomnio → descanso → concentración"
+    ],
+    "correct": 2,
+    "explanation": "El cansancio puede llevar a consumir café, dificultar el sueño y perpetuar el cansancio."
+  },
+  {
+    "difficulty": "Media",
+    "level": "Nivel 3 · Insomnio, cafeína y descanso",
+    "title": "¿Qué diferencia existe entre dormir poco y presentar insomnio?",
+    "options": [
+      "Ambos implican dormir voluntariamente menos",
+      "El insomnio aparece únicamente por anemia",
+      "Dormir poco siempre implica insomnio",
+      "El insomnio dificulta dormir aun teniendo oportunidad"
+    ],
+    "correct": 3,
+    "explanation": "El insomnio implica dificultad para dormir aun cuando hay oportunidad de hacerlo. El consumo de cafeína y los hábitos de sueño irregulares pueden contribuir a estas dificultades."
+  },
+  {
+    "difficulty": "Difícil",
+    "level": "Nivel 4 · Consecuencias cognitivas y razonamiento",
+    "title": "Sofía pierde el hilo de una explicación durante Bioquímica. ¿Qué función está comprometida?",
+    "options": [
+      "Memoria procedimental",
+      "Atención sostenida",
+      "Coordinación motora",
+      "Percepción espacial"
+    ],
+    "correct": 1,
+    "explanation": "La atención sostenida permite mantener el foco durante una explicación."
+  },
+  {
+    "difficulty": "Difícil",
+    "level": "Nivel 4 · Consecuencias cognitivas y razonamiento",
+    "title": "¿Qué estructura cerebral participa en la formación de nuevos recuerdos?",
+    "options": [
+      "Cerebelo",
+      "Bulbo raquídeo",
+      "Hipocampo",
+      "Médula espinal"
+    ],
+    "correct": 2,
+    "explanation": "El hipocampo participa en la formación de nuevos recuerdos."
+  },
+  {
+    "difficulty": "Difícil",
+    "level": "Nivel 4 · Consecuencias cognitivas y razonamiento",
+    "title": "Sofía estudia toda la noche y al día siguiente olvida lo aprendido. ¿Qué proceso pudo afectarse?",
+    "options": [
+      "Consolidación de la memoria",
+      "Producción de eritrocitos",
+      "Coordinación muscular",
+      "Regulación de la glucemia"
+    ],
+    "correct": 0,
+    "explanation": "La falta de sueño puede afectar la consolidación de la memoria y dificultar recordar lo estudiado."
+  },
+  {
+    "difficulty": "Difícil",
+    "level": "Nivel 4 · Consecuencias cognitivas y razonamiento",
+    "title": "¿Cuál es la explicación más completa del bajo rendimiento académico de Sofía?",
+    "options": [
+      "La dificultad exclusiva de las materias",
+      "La deficiencia de hierro como única causa",
+      "La falta de horas dedicadas al estudio",
+      "La interacción entre anemia, estrés y falta de sueño"
+    ],
+    "correct": 3,
+    "explanation": "La interacción entre anemia, estrés y falta de sueño ofrece la explicación más completa. La restricción del sueño puede perjudicar la atención y la memoria, y la deficiencia de hierro también puede afectar el desempeño cognitivo."
   }
 ];
